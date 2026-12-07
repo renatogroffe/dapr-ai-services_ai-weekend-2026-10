@@ -10,3 +10,5 @@ Exemplos utilizados:
 Saiba mais sobre o APISIX como solução de AI Gateway em: https://apisix.apache.org/ai-gateway/
 
 E sobre o suporte do Dapr a IAs em: https://docs.dapr.io/developing-applications/building-blocks/conversation/conversation-overview/
+
+---
