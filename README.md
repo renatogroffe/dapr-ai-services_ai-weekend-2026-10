@@ -34,3 +34,11 @@ Acesse este [**link**](/img/) para visualizar todas as fotos da apresentação.
 Deixo aqui meus agradecimentos ao **Prof. Atila Olivi (SENAI)** por todo o apoio para que participássemos como palestrantes neste evento.
 
 ---
+
+![Renato 1](img/renato-08.jpeg)
+
+![Renato 2](img/renato-11.jpeg)
+
+![Renato 3](img/renato-20.jpeg)
+
+![Renato 4](img/renato-22.jpeg)
