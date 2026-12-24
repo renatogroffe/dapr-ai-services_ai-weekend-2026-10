@@ -31,7 +31,7 @@ Local: **Escola SENAI Suíço-Brasileira Paulo Ernesto Tolle - Rua Bento Branco 
 
 Acesse este [**link**](/img/) para visualizar todas as fotos da apresentação.
 
-Deixo aqui meus agradecimentos ao **Prof. Atila Olivi (SENAI)** por todo o apoio para que participássemos como palestrantes neste evento.
+Deixo aqui meus agradecimentos ao **Prof. Atila Olivi (SENAI)** por todo o apoio para que eu participasse como palestrante neste evento.
 
 ---
 
