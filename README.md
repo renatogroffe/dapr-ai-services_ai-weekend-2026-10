@@ -21,7 +21,7 @@ Evento: **AI Weekend 2026: Inteligência Artificial, Agents, Nuvem, Desenvolvime
 
 Data: **24/10/2026 (sábado)**
 
-Tecnologias e tópicos abordados: **?????????????????? Inteligência Artificial, Segurança, Arquitetura de Soluções, LLMs, APISIX, Azure APIM, Azure AI Gateway, Kong, Lite LLM, Docker, Kubernetes, Docker Compose, Microsoft Foundry, Google Vertex, OpenTelemetry, Grafana Cloud, Prometheus, Langfuse...**
+Tecnologias e tópicos abordados: **Inteligência Artificial, Segurança, Dapr, .NET, C#, Microservices, Cloud Native, CNCF, Arquitetura de Soluções, LLMs, APISIX, Azure APIM, Azure AI Gateway, Kong, Lite LLM, Docker, Kubernetes, Docker Compose, Microsoft Foundry, Google Vertex, Grok, OpenTelemetry, Grafana, Tempo, Loki, Prometheus, Langfuse, Java, Javascript/Node, Python, Go, Rust...**
 
 Número de participantes: **29 pessoas**
 
