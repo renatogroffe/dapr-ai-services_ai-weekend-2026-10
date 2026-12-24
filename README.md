@@ -42,3 +42,9 @@ Deixo aqui meus agradecimentos ao **Prof. Atila Olivi (SENAI)** por todo o apoio
 ![Renato 3](img/renato-20.jpeg)
 
 ![Renato 4](img/renato-22.jpeg)
+
+![Encerramento 1](img/encerramento-03.jpeg)
+
+![Encerramento 2](img/encerramento-04.jpeg)
+
+![Banner do evento](img/ai-wknd-2026-sp-2ed.png)
