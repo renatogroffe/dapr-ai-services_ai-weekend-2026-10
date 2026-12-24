@@ -12,3 +12,25 @@ Saiba mais sobre o APISIX como solução de AI Gateway em: https://apisix.apache
 E sobre o suporte do Dapr a IAs em: https://docs.dapr.io/developing-applications/building-blocks/conversation/conversation-overview/
 
 ---
+
+## Informações sobre o evento
+
+Título da apresentação: **Descomplicando o uso de múltiplas IAs com Dapr e AI Gateways**
+
+Evento: **AI Weekend 2026: Inteligência Artificial, Agents, Nuvem, Desenvolvimento... - 2a edição**
+
+Data: **24/10/2026 (sábado)**
+
+Tecnologias e tópicos abordados: **?????????????????? Inteligência Artificial, Segurança, Arquitetura de Soluções, LLMs, APISIX, Azure APIM, Azure AI Gateway, Kong, Lite LLM, Docker, Kubernetes, Docker Compose, Microsoft Foundry, Google Vertex, OpenTelemetry, Grafana Cloud, Prometheus, Langfuse...**
+
+Número de participantes: **29 pessoas**
+
+Link do evento (inscrições): [**Sympla**](https://www.sympla.com.br/evento/ai-weekend-intel-artificial-agents-nuvem-dev-2a-ed-gratuito-e-presencial-sao-paulo-sp/3621134)
+
+Local: **Escola SENAI Suíço-Brasileira Paulo Ernesto Tolle - Rua Bento Branco de Andrade Filho, 379 - Santo Amaro - São Paulo/SP - CEP 04757-000**
+
+Acesse este [**link**](/img/) para visualizar todas as fotos da apresentação.
+
+Deixo aqui meus agradecimentos ao **Prof. Atila Olivi (SENAI)** por todo o apoio para que participássemos como palestrantes neste evento.
+
+---
